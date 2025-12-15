@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="photos\images.jpg" />
+    <None Remove="photos\הורדה %281%29.jpg" />
+    <None Remove="photos\הורדה %282%29.jpg" />
+    <None Remove="photos\הורדה %283%29.jpg" />
+    <None Remove="photos\הורדה %284%29.jpg" />
+    <None Remove="photos\הורדה %285%29.jpg" />
+    <None Remove="photos\הורדה %286%29.jpg" />
+    <None Remove="photos\הורדה %287%29.jpg" />
+    <None Remove="photos\הורדה %288%29.jpg" />
+    <None Remove="photos\הורדה %289%29.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="photos\images.jpg" />
+    <Resource Include="photos\הורדה (1).jpg" />
+    <Resource Include="photos\הורדה (2).jpg" />
+    <Resource Include="photos\הורדה (3).jpg" />
+    <Resource Include="photos\הורדה (4).jpg" />
+    <Resource Include="photos\הורדה (5).jpg" />
+    <Resource Include="photos\הורדה (6).jpg" />
+    <Resource Include="photos\הורדה (7).jpg" />
+    <Resource Include="photos\הורדה (8).jpg" />
+    <Resource Include="photos\הורדה (9).jpg" />
+  </ItemGroup>
+
+</Project>
